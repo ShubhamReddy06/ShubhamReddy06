@@ -29,6 +29,7 @@
 | Project | Description | Stack |
 |--------|-------------|-------|
 | 🎮 [Browser Game](https://github.com/ShubhamReddy06/1st-Game) | My first interactive browser game | HTML, JS |
+| 🤑 [Browser Page](https://moneyheist06.vercel.app/) | My first interactive browser Page | HTML, JS and more.. |
 
 *(More coming soon — currently building...)*
 
