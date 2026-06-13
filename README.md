@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Shubham Reddy
 
-<!--
-**ShubhamReddy06/ShubhamReddy06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer in Progress | HTML · CSS · JavaScript | B.Tech CSE
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 🎓 B.Tech CSE student
+- 💻 Currently learning **JavaScript, React, and Node.js**
+- 🌱 Building towards full-stack development
+- 📚 Levelling up in **DSA and web development**
+- 🎯 Goal: Build production-ready apps and land an internship
+
+---
+
+### 🛠️ Tech Stack
+
+**Currently Learning**
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+---
+
+### 📌 Projects
+
+| Project | Description | Stack |
+|--------|-------------|-------|
+| 🎮 [Browser Game](https://github.com/ShubhamReddy06/1st-Game) | My first interactive browser game | HTML, JS |
+
+*(More coming soon — currently building...)*
+
+---
+
+### 📊 GitHub Stats
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamReddy06&layout=compact&theme=tokyonight&hide_border=true)
