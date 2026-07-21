@@ -28,8 +28,8 @@
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| ⚡️ [Browser Page](https://attack-on-titans-pied.vercel.app/) | My first interactive browser Page | HTML, JS and more..|
-| 🤑 [Browser Page](https://moneyheist06.vercel.app/) | My Second interactive browser Page | HTML, JS and more.. |
+| ⚡️ [Browser Page](https://attack-on-titans-pied.vercel.app/) | Interactive browser Page | HTML, JS and more..|
+| 🤑 [Browser Page](https://moneyheist06.vercel.app/) | Interactive browser Page | HTML, JS and more.. |
 
 *(More coming soon — currently building...)*
 
